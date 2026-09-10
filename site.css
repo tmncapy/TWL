@@ -1,0 +1,425 @@
+@font-face {
+    font-family: "Impact";
+    src: url('../Fonts/UTM HelvetIns.ttf') format('truetype');
+}
+
+html {
+	height: 100%;
+}
+
+body {
+	height: 100%;
+	width: 100%;
+	background: black;
+	font-family: "Impact";
+	color: white;
+	-webkit-text-stroke-width: 2px;
+    -webkit-text-stroke-color: black;
+    overflow: hidden;
+}
+
+canvas { 
+	width: 100%;
+	height: 100%;
+}
+
+table.coin-table {
+	width: 100%;
+	height: 100%;
+	border-collapse: collapse;
+}
+
+table.coin-table td {
+	vertical-align: middle;
+	text-align: center;
+}
+
+div {
+	position: absolute;
+	margin: auto;
+}
+
+div.coin-table-holder {
+	left: 100px;
+	width: 250px;
+	top: 165px;
+	bottom: 165px;
+}
+
+div.coin-bank-total {
+	width: 1000px;
+	height: 250px;
+	left: 0px;
+	right: 0px;
+	bottom: 25px;
+	background: url("../Images/coin_total.png");
+	background-repeat: no-repeat;
+	background-size: 100% auto;
+	text-align: center;
+	font-size: 60pt;
+	padding-top: 50px;
+	-webkit-text-stroke-width: 4px;
+	-moz-opacity: 0;
+	-webkit-opacity: 0;
+	opacity: 0;
+}
+
+div.coin-bank-current-footer {
+	width: 100%;
+	margin-top: 10px;
+	font-size: 40pt;
+	-webkit-text-stroke-width: 2px;
+	text-align: center;
+}
+
+div.coin-bank-total-footer {
+	position: absolute;
+	width: 200px;
+	font-size: 50pt;
+	left: 0px;
+	right: 0px;
+	bottom: 75px;
+	-webkit-text-stroke-width: 4px;
+	text-align: center;
+	-moz-opacity: 0;
+	-webkit-opacity: 0;
+	opacity: 0;
+}
+
+div.coin-bottom {
+	height: 125px;
+	width: 250px;
+	margin: auto;
+	bottom: 25px;
+	left: 100px;
+	background: url("../Images/coin_silver.png");
+	background-repeat: no-repeat;
+	background-size: 100% auto;
+	text-align: center;
+}
+
+div.coin-bottom p {
+	font-size: 36pt;
+	margin-top: 30px;
+}
+
+div.coin-head-to-head {
+	position: relative;
+	margin: auto;
+	width: 150px;
+	height: 75px;
+}
+
+div.coin-head-to-head p {
+	position: relative;
+	margin: auto;
+}
+
+div.coin-head-to-head-blue {
+	position: absolute;
+	margin: auto;
+	width: 150px;
+	height: 75px;
+	background: url("../Images/coin_blue.png");
+	background-repeat: no-repeat;
+	background-size: 100% 100%;
+}
+
+div.coin-head-to-head-red {
+	position: absolute;
+	margin: auto;
+	width: 150px;
+	height: 75px;
+	background: url("../Images/coin_red.png");
+	background-repeat: no-repeat;
+	background-size: 100% 100%;
+	-moz-opacity: 0;
+	-webkit-opacity: 0;
+	opacity: 0;
+}
+
+div.coin-head-to-head-name {
+	position: static;
+	width: 50px;
+	height: 100px;
+	min-width: 500px;
+	min-height: 100px;
+	background: url("../Images/coin_silver.png");
+	background-repeat: no-repeat;
+	background-size: 100% 100%;
+	text-align: center;
+	padding-top: 15px;
+}
+
+div.coin-head-to-head-name p {
+	font-size: 30pt;
+}
+
+div.coin-time {
+	height: 100px;
+	width: 200px;
+	margin: auto;
+	right: 100px;
+	background: url("../Images/coin_silver.png");
+	background-repeat: no-repeat;
+	background-size: 100% auto;
+	text-align: center;
+}
+
+p.time-left {
+	font-size: 36pt;
+	margin-top: 20px;
+}
+
+div.coin-top {
+	height: 125px;
+	width: 250px;
+	top: 25px;
+	left: 50px;
+	text-align: center;
+	z-index: 12;
+}
+
+div.coin-top p {
+	position: absolute;
+	margin: auto;
+	left: 0px;
+	right: 0px;
+	font-size: 36pt;
+	margin-top: 30px;
+}
+
+div.coin-tree {
+	position: absolute;
+	margin: auto;
+	left: 135px;
+	width: 180px;
+	top: 165px;
+	bottom: 155px;
+}
+
+div.coin-holder {
+	position: relative;
+	height: 100%;
+	width: 100%;
+}
+
+div.coin {
+	top: 0px;
+	bottom: 0px;
+	left: 0px;
+	right: 0px;
+	width: 250px;
+	height: 125px;
+}
+
+div.coin p {
+	font-size: 36pt;
+	position: absolute;
+	margin: auto;
+	left: 0px;
+	right: 0px;
+	top: 26px;
+}
+
+div.coin-small {
+	top: 0px;
+	bottom: 0px;
+	left: 0px;
+	right: 0px;
+	width: 180px;
+	height: 90px;
+}
+
+div.coin-small p {
+	font-size: 26pt;
+	position: absolute;
+	margin: auto;
+	left: 0px;
+	right: 0px;
+	top: 16px;
+}
+
+div.coin-blue {
+	position: absolute;
+	margin: auto;
+	width: 100%;
+	height: 100%;
+	background: url("../Images/coin_blue.png");
+	background-repeat: no-repeat;
+	background-size: 100% auto;
+	top: 0px;
+	bottom: 0px;
+	left: 0px;
+	right: 0px;
+}
+
+div.coin-red {
+	position: absolute;
+	margin: auto;
+	background: url("../Images/coin_red.png");
+	background-repeat: no-repeat;
+	background-size: 100% auto;
+	top: 0px;
+	bottom: 0px;
+	left: 0px;
+	right: 0px;
+	-moz-opacity: 0;
+	-webkit-opacity: 0;
+	opacity: 0;
+}
+
+div.coin-top-red {
+	height: 125px;
+	width: 250px;
+	margin: auto;
+	background: url("../Images/coin_red.png");
+	background-repeat: no-repeat;
+	background-size: 100% auto;
+	text-align: center;
+	-moz-opacity: 0;
+	-webkit-opacity: 0;
+	opacity: 0;
+}
+
+div.coin-silver {
+	position: absolute;
+	margin: auto;
+	width: 100%;
+	height: 100%;
+	background: url("../Images/coin_silver.png");
+	background-repeat: no-repeat;
+	background-size: 100% auto;
+	top: 0px;
+	bottom: 0px;
+	left: 0px;
+	right: 0px;
+}
+
+div.disclaimer {
+	position: absolute;
+	margin: auto;
+	top: 0px;
+	bottom: 0px;
+	left: 0px;
+	right: 0px;
+	background-color: black;
+	z-index: 5000;
+	text-align: center;
+}
+
+div.animation-div {
+	top: 0px;
+	bottom: 0px;
+	left: 0px;
+	right: 0px;
+	-moz-opacity: 0;
+	-webkit-opacity: 0;
+	opacity: 0;
+	animation-fill-mode: forwards !important;
+	animation-timing-function: linear !important;
+	-webkit-animation-timing-function: linear !important;
+}
+
+div.head-to-head-tree {
+	position: absolute;
+	margin: auto;
+	bottom: 50px;
+	left: 0px;
+	right: 0px;
+	width: 100%;
+	text-align: center;
+	-moz-opacity: 0;
+	-webkit-opacity: 0;
+	opacity: 0;
+}
+
+div.logo-background {
+	top: 0px;
+	bottom: 0px;
+	left: 0px;
+	right: 0px;
+	background: url("../Images/background.png");
+	background-repeat: no-repeat;
+	background-size: 100% 100%;
+	z-index: 10;
+}
+
+div.logo {
+	top: 0px;
+	bottom: 0px;
+	left: 0px;
+	right: 0px;
+	width: 480px;
+	height: 470px;
+	background: url("../Images/logo.png");
+	-webkit-mask-image: url("../Images/logo.png");
+	background-repeat: no-repeat;
+	background-size: 100% auto;
+	z-index: 11;
+	overflow: hidden;
+}
+
+div.logo-glint {
+	top: 0px;
+	bottom: 0px;
+	left: -480px;
+	width: 480px;
+	height: 470px;
+	background: url("../Images/logo_glint.png");
+    background-repeat: no-repeat;
+	background-size: 100% auto;
+}
+
+div.stage-background {
+	top: 0px;
+	bottom: 0px;
+	left: 0px;
+	right: 0px;
+	background: #042133;
+	overflow: hidden;
+	-webkit-clip-path: polygon(100% 100%, 100% 100%, 100% 100%, 100% 100%, 100% 100%, 100% 100%, 100% 100%);
+	clip-path: polygon(100% 100%, 100% 100%, 100% 100%, 100% 100%, 100% 100%, 100% 100%, 100% 100%);
+	animation-fill-mode: forwards !important;
+	animation-timing-function: linear !important;
+	-webkit-animation-timing-function: linear !important;
+}
+
+div.stage-background-light {
+	height: 2160px;
+	width: 2160px;
+	background: url("../Images/stage_background_light.png");
+	background-size: 100%;
+	background-repeat: no-repeat;
+	background-position: center;
+	right: -600px;
+	bottom: -600px;
+	animation: rotate_stage_background_light 16s infinite linear;
+	-webkit-animation: rotate_stage_background_light 16s infinite linear;
+}
+
+img.checkmark, img.xmark {
+	position: absolute;
+	margin: auto;
+	top: 0px;
+	bottom: 0px;
+	right: 0px;
+	left: 0px;
+	width: 150px;
+	height: 75px;
+	-moz-opacity: 0;
+	-webkit-opacity: 0;
+	opacity: 0;
+}
+
+table.head-to-head-table {
+    border-spacing: 10px;
+    border-collapse: separate;
+	margin: auto;
+}
+
+table.head-to-head-table p {
+	font-size: 30pt;
+	color: gray;
+	padding-top: 10px;
+}

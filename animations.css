@@ -1,0 +1,52 @@
+@keyframes super_ring_intro {
+	0% {
+		clip-path: polygon(100% 100%, 100% 100%, 100% 100%, 100% 100%, 100% 100%);
+	}
+	
+	50% {
+		clip-path: polygon(0% 100%, 0% 100%, 100% 0%, 100% 0%, 100% 100%);
+	}
+	
+	100% {
+		clip-path: polygon(0% 100%, 0% 0%, 0% 0%, 100% 0%, 100% 100%);
+	}
+}
+
+@keyframes super_ring_video_switch_step_1 {
+	0% {
+		clip-path: polygon(100% 100%, 100% 100%, 100% 100%, 100% 100%, 100% 100%, 100% 100%);
+	}
+	
+	50% {
+		clip-path: polygon(0% 100%, 0% 100%, 100% 0%, 100% 0%, 100% 100%, 100% 100%);
+	}
+	
+	100% {
+		clip-path: polygon(0% 100%, 0% 0%, 0% 0%, 100% 0%, 100% 0%, 100% 100%);
+	}
+}
+
+@keyframes super_ring_video_switch_step_2 {
+	0% {
+		clip-path: polygon(0% 100%, 0% 0%, 0% 0%, 100% 0%, 100% 0%, 100% 100%);
+	}
+	
+	50% {
+		clip-path: polygon(0% 100%, 0% 0%, 0% 0%, 0% 0%, 100% 100%, 100% 100%);
+	}
+	
+	100% {
+		clip-path: polygon(0% 100%, 0% 100%, 0% 100%, 0% 100%, 0% 100%, 0% 100%);
+	}
+}
+
+@keyframes rotate_stage_background_light {
+	from {
+		transform: rotate(0deg);
+		-webkit-transform: rotate(0deg);
+	}
+	to {
+		transform: rotate(359deg);
+		-webkit-transform: rotate(359deg);
+	}
+}
